@@ -286,7 +286,7 @@ resource "google_cloud_run_v2_service" "registry_api_tasks" {
       resources {
         limits = {
           cpu    = "1"
-          memory = "2Gi"
+          memory = "512Mi"
         }
       }
 
